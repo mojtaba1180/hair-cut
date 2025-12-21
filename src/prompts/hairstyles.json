@@ -1,0 +1,204 @@
+{
+  "hairstyles_library": [
+    {
+      "category": "Short & Modern",
+      "items": [
+        {
+          "name": "Pixie cut",
+          "id": 1,
+          "prompt_file": "src/prompts/items/1.json",
+          "info_fa": {
+            "name": "پیکسی",
+            "description": "مدل کوتاه و جسورانه با لایه‌های خرد"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Bob cut",
+          "id": 2,
+          "prompt_file": "src/prompts/items/2.json",
+          "info_fa": {
+            "name": "باب کلاسیک",
+            "description": "مدل مصری یا باب ساده تا چانه"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Asymmetrical bob",
+          "id": 3,
+          "prompt_file": "src/prompts/items/3.json",
+          "info_fa": {
+            "name": "باب نامتقارن",
+            "description": "مدل باب که یک طرف بلندتر از طرف دیگر است"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Undercut",
+          "id": 4,
+          "prompt_file": "src/prompts/items/4.json",
+          "info_fa": {
+            "name": "آندرکات",
+            "description": "تراشیده شدن دور سر و بلند بودن روی مو"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Buzz cut",
+          "id": 5,
+          "prompt_file": "src/prompts/items/5.json",
+          "info_fa": {
+            "name": "باز کات",
+            "description": "مدل بسیار کوتاه ماشین شده"
+          },
+          "reference_image": ""
+        }
+      ]
+    },
+    {
+      "category": "Medium & Long",
+      "items": [
+        {
+          "name": "Shoulder-length hair",
+          "id": 6,
+          "prompt_file": "src/prompts/items/6.json",
+          "info_fa": {
+            "name": "تا شانه",
+            "description": "مدل موی متوسط تا روی شانه"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Long wavy hair",
+          "id": 7,
+          "prompt_file": "src/prompts/items/7.json",
+          "info_fa": {
+            "name": "بلند موج‌دار",
+            "description": "موهای بلند با موج‌های طبیعی و زیبا"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Straight long hair",
+          "id": 8,
+          "prompt_file": "src/prompts/items/8.json",
+          "info_fa": {
+            "name": "بلند لخت",
+            "description": "موهای بلند، صاف و براق"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Layered hair",
+          "id": 9,
+          "prompt_file": "src/prompts/items/9.json",
+          "info_fa": {
+            "name": "لیر (لایه لایه)",
+            "description": "مدل خرد شده لایه لایه برای حجم دهی"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Hime cut",
+          "id": 10,
+          "prompt_file": "src/prompts/items/10.json",
+          "info_fa": {
+            "name": "هیمه کات",
+            "description": "مدل ژاپنی با چتری صاف و دسته‌های کناری"
+          },
+          "reference_image": ""
+        }
+      ]
+    },
+    {
+      "category": "Braids & Updos",
+      "items": [
+        {
+          "name": "High Ponytail",
+          "id": 11,
+          "prompt_file": "src/prompts/items/11.json",
+          "info_fa": {
+            "name": "دم اسبی بالا",
+            "description": "موهای جمع شده در بالای سر"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "French braid",
+          "id": 12,
+          "prompt_file": "src/prompts/items/12.json",
+          "info_fa": {
+            "name": "بافت فرانسوی",
+            "description": "بافت کلاسیک و شیک از جلوی سر"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Messy bun",
+          "id": 13,
+          "prompt_file": "src/prompts/items/13.json",
+          "info_fa": {
+            "name": "گوجه‌ای شلخته",
+            "description": "مدل جمع کرده غیررسمی و راحت"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Cornrows",
+          "id": 14,
+          "prompt_file": "src/prompts/items/14.json",
+          "info_fa": {
+            "name": "بافت آفریقایی",
+            "description": "بافت‌های ریز و چسبیده به کف سر"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Dreadlocks",
+          "id": 15,
+          "prompt_file": "src/prompts/items/15.json",
+          "info_fa": {
+            "name": "تارتن (دردلاک)",
+            "description": "موهای بافته و گره خورده ضخیم"
+          },
+          "reference_image": ""
+        }
+      ]
+    },
+    {
+      "category": "Texture & Style",
+      "items": [
+        {
+          "name": "Curly hair",
+          "id": 16,
+          "prompt_file": "src/prompts/items/16.json",
+          "info_fa": {
+            "name": "فر",
+            "description": "موهای فر و حلقوی طبیعی"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Afro",
+          "id": 17,
+          "prompt_file": "src/prompts/items/17.json",
+          "info_fa": {
+            "name": "افرو",
+            "description": "مدل موی پف‌دار و حجیم آفریقایی"
+          },
+          "reference_image": ""
+        },
+        {
+          "name": "Wet hair look",
+          "id": 18,
+          "prompt_file": "src/prompts/items/18.json",
+          "info_fa": {
+            "name": "استایل خیس",
+            "description": "ظاهر براق و مرطوب مدلینگ"
+          },
+          "reference_image": ""
+        }
+      ]
+    }
+  ]
+}
